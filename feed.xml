@@ -9,7 +9,17 @@
   <itunes:author>Research Projects</itunes:author>
   <itunes:category text="Education"/>
   <itunes:explicit>false</itunes:explicit>
-  <lastBuildDate>Fri, 14 Aug 2026 19:00:00 +0200</lastBuildDate>
+  <lastBuildDate>Fri, 14 Aug 2026 20:00:00 +0200</lastBuildDate>
+
+  <item>
+    <title>Ghana-SSB - Ghana Food Inflation Context</title>
+    <description>NotebookLM deep dive on the Ghana Food Inflation Context literature cluster from the Ghana-SSB project's lit review — food inflation and diet affordability evidence in Ghana and comparable low- and middle-income settings (Headey, Masters et al., Herforth) and its relevance to SSB tax price pass-through in Ghana.</description>
+    <pubDate>Fri, 14 Aug 2026 20:00:00 +0200</pubDate>
+    <guid isPermaLink="true">https://nathan-sivewright.github.io/research-podcast/episodes/ghana-ssb-ghana-food-inflation-context.m4a</guid>
+    <enclosure url="https://nathan-sivewright.github.io/research-podcast/episodes/ghana-ssb-ghana-food-inflation-context.m4a" length="67968519" type="audio/mp4"/>
+    <itunes:duration>00:35:11</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
 
   <item>
     <title>Ghana-SSB - Ad-Valorem &amp; Menu-Cost Pricing Theory</title>
