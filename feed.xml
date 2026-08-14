@@ -9,7 +9,17 @@
   <itunes:author>Research Projects</itunes:author>
   <itunes:category text="Education"/>
   <itunes:explicit>false</itunes:explicit>
-  <lastBuildDate>Fri, 14 Aug 2026 21:30:00 +0200</lastBuildDate>
+  <lastBuildDate>Fri, 14 Aug 2026 21:40:00 +0200</lastBuildDate>
+
+  <item>
+    <title>Ghana-SSB - Water and Diet Habits</title>
+    <description>NotebookLM deep dive on the Water and Diet Habits literature cluster from the Ghana-SSB project's lit review — drinking water access, quality, and purchasing behaviour in Ghana (particularly Accra), including sachet and bottled water as substitutes for other beverages — and its relevance to SSB tax price pass-through in Ghana.</description>
+    <pubDate>Fri, 14 Aug 2026 21:40:00 +0200</pubDate>
+    <guid isPermaLink="true">https://nathan-sivewright.github.io/research-podcast/episodes/ghana-ssb-water-and-diet-habits.m4a</guid>
+    <enclosure url="https://nathan-sivewright.github.io/research-podcast/episodes/ghana-ssb-water-and-diet-habits.m4a" length="35705770" type="audio/mp4"/>
+    <itunes:duration>00:18:29</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
 
   <item>
     <title>SEEC - Sugar and cognition</title>
