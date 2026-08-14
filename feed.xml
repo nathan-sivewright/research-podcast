@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<channel>
+  <title>Research Podcast</title>
+  <link>https://nathan-sivewright.github.io/research-podcast/</link>
+  <atom:link href="https://nathan-sivewright.github.io/research-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>NotebookLM deep-dive audio overviews of literature-review reading lists across research projects.</description>
+  <language>en-us</language>
+  <itunes:author>Research Projects</itunes:author>
+  <itunes:category text="Education"/>
+  <itunes:explicit>false</itunes:explicit>
+  <lastBuildDate>Thu, 14 Aug 2026 00:00:00 +0200</lastBuildDate>
+
+</channel>
+</rss>
