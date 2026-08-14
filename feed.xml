@@ -9,7 +9,37 @@
   <itunes:author>Research Projects</itunes:author>
   <itunes:category text="Education"/>
   <itunes:explicit>false</itunes:explicit>
-  <lastBuildDate>Fri, 14 Aug 2026 20:00:00 +0200</lastBuildDate>
+  <lastBuildDate>Fri, 14 Aug 2026 21:30:00 +0200</lastBuildDate>
+
+  <item>
+    <title>SEEC - Sugar and cognition</title>
+    <description>NotebookLM deep dive on the Sugar and cognition literature cluster from the SEEC project's lit review — direct human evidence linking sugar intake or exposure to cognitive outcomes — and its relevance to the SEEC study (a regression discontinuity design using the 1953 UK sugar de-rationing natural experiment, Aberdeen Children of the 1950s cohort, to estimate effects of early-life sugar exposure on later cognitive outcomes).</description>
+    <pubDate>Fri, 14 Aug 2026 21:30:00 +0200</pubDate>
+    <guid isPermaLink="true">https://nathan-sivewright.github.io/research-podcast/episodes/seec-sugar-and-cognition.m4a</guid>
+    <enclosure url="https://nathan-sivewright.github.io/research-podcast/episodes/seec-sugar-and-cognition.m4a" length="42119175" type="audio/mp4"/>
+    <itunes:duration>00:21:48</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+
+  <item>
+    <title>SEEC - Fetal origins and human capital</title>
+    <description>NotebookLM deep dive on the Fetal origins and human capital literature cluster from the SEEC project's lit review — the fetal origins hypothesis and its links to later human capital and economic outcomes — and its relevance to the SEEC study (1953 UK sugar de-rationing natural experiment, Aberdeen Children of the 1950s cohort).</description>
+    <pubDate>Fri, 14 Aug 2026 21:20:00 +0200</pubDate>
+    <guid isPermaLink="true">https://nathan-sivewright.github.io/research-podcast/episodes/seec-fetal-origins-and-human-capital.m4a</guid>
+    <enclosure url="https://nathan-sivewright.github.io/research-podcast/episodes/seec-fetal-origins-and-human-capital.m4a" length="38265305" type="audio/mp4"/>
+    <itunes:duration>00:19:48</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+
+  <item>
+    <title>Ghana-SSB - SSB Tax Pass-Through Evidence</title>
+    <description>NotebookLM deep dive on the SSB Tax Pass-Through Evidence literature cluster from the Ghana-SSB project's lit review — international empirical evidence on sugar-sweetened beverage tax pass-through to retail prices — and its relevance to SSB tax price pass-through in Ghana.</description>
+    <pubDate>Fri, 14 Aug 2026 21:10:00 +0200</pubDate>
+    <guid isPermaLink="true">https://nathan-sivewright.github.io/research-podcast/episodes/ghana-ssb-ssb-tax-pass-through-evidence.m4a</guid>
+    <enclosure url="https://nathan-sivewright.github.io/research-podcast/episodes/ghana-ssb-ssb-tax-pass-through-evidence.m4a" length="38762202" type="audio/mp4"/>
+    <itunes:duration>00:20:04</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
 
   <item>
     <title>Ghana-SSB - Ghana Food Inflation Context</title>
