@@ -9,7 +9,17 @@
   <itunes:author>Research Projects</itunes:author>
   <itunes:category text="Education"/>
   <itunes:explicit>false</itunes:explicit>
-  <lastBuildDate>Thu, 14 Aug 2026 00:00:00 +0200</lastBuildDate>
+  <lastBuildDate>Fri, 14 Aug 2026 19:00:00 +0200</lastBuildDate>
+
+  <item>
+    <title>Ghana-SSB - Ad-Valorem &amp; Menu-Cost Pricing Theory</title>
+    <description>NotebookLM deep dive on the Ad-Valorem &amp; Menu-Cost Pricing Theory literature cluster from the Ghana-SSB project's lit review — ad-valorem/specific tax incidence under imperfect competition, menu-cost and pass-through theory (Hamilton, Delipalla &amp; O'Donnell, Adachi &amp; Fabinger, Kroft et al., Richards et al., Jimenez-Rodriguez &amp; Morales-Zumaquero) and its relevance to SSB tax price pass-through in Ghana.</description>
+    <pubDate>Fri, 14 Aug 2026 19:00:00 +0200</pubDate>
+    <guid isPermaLink="true">https://nathan-sivewright.github.io/research-podcast/episodes/ghana-ssb-ad-valorem-menu-cost-pricing-theory.m4a</guid>
+    <enclosure url="https://nathan-sivewright.github.io/research-podcast/episodes/ghana-ssb-ad-valorem-menu-cost-pricing-theory.m4a" length="68157635" type="audio/mp4"/>
+    <itunes:duration>00:35:17</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
 
 </channel>
 </rss>
